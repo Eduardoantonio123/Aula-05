@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hackathon Code Minas - Inscrição</title>
+</head>
+<body>
+
+    <header>
+        <h1>Hackathon Code Minas</h1>
+        <p>24 horas de criatividade, tecnologia e inovação!</p>
+    </header>
+
+    <main>
+        <h2>Inscrição de Equipes</h2>
+        <p>Preencha os dados da equipe para participar do evento.</p>
+
+        <form action="" method="get">
+
+            <div>
+                <label for="equipe">Nome da equipe:</label>
+                <input
+                    type="text"
+                    id="equipe"
+                    name="equipe"
+                    autocomplete="off"
+                    required
+                >
+            </div>
+
+            <br>
+
+            <div>
+                <label for="lider">Nome completo do líder:</label>
+                <input
+                    type="text"
+                    id="lider"
+                    name="lider"
+                    autocomplete="name"
+                    required
+                >
+            </div>
+
+            <br>
+
+            <div>
+                <label for="email">E-mail do líder:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <br>
+
+            <div>
+                <label for="telefone">Telefone do líder:</label>
+                <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    placeholder="(31) 99999-2211"
+                    pattern="\(\d{2}\) \d{4,5}-\d{4}"
+                    autocomplete="tel"
+                    required
+                >
+            </div>
+
+            <br>
+
+            <div>
+                <label for="integrantes">Quantidade de integrantes:</label>
+                <input
+                    type="number"
+                    id="integrantes"
+                    name="integrantes"
+                    min="2"
+                    max="5"
+                    required
+                >
+            </div>
+
+            <br>
+
+            <fieldset>
+                <legend>Área do projeto</legend>
+
+                <input
+                    type="radio"
+                    id="educacao"
+                    name="area"
+                    value="Educação"
+                    required
+                >
+                <label for="educacao">Educação</label>
+
+                <br>
+
+                <input
+                    type="radio"
+                    id="saude"
+                    name="area"
+                    value="Saúde"
+                >
+                <label for="saude">Saúde</label>
+
+                <br>
+
+                <input
+                    type="radio"
+                    id="meio-ambiente"
+                    name="area"
+                    value="Meio ambiente"
+                >
+                <label for="meio-ambiente">Meio ambiente</label>
+
+                <br>
+
+                <input
+                    type="radio"
+                    id="mobilidade"
+                    name="area"
+                    value="Mobilidade"
+                >
+                <label for="mobilidade">Mobilidade</label>
+            </fieldset>
+
+            <br>
+
+            <div>
+                <label for="resumo">Resumo da ideia do projeto:</label>
+                <br>
+                <textarea
+                    id="resumo"
+                    name="resumo"
+                    rows="6"
+                    cols="40"
+                    minlength="30"
+                    maxlength="500"
+                    required
+                ></textarea>
+            </div>
+
+            <br>
+
+            <div>
+                <input
+                    type="checkbox"
+                    id="acessibilidade"
+                    name="acessibilidade"
+                    value="Sim"
+                >
+                <label for="acessibilidade">
+                    Algum integrante precisa de recurso de acessibilidade no local?
+                </label>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="detalhes">
+                    Se necessário, informe qual recurso de acessibilidade:
+                </label>
+                <br>
+                <textarea
+                    id="detalhes"
+                    name="detalhes"
+                    rows="3"
+                    cols="40"
+                    maxlength="300"
+                ></textarea>
+            </div>
+
+            <br>
+
+            <button type="submit">Enviar inscrição</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>Hackathon Code Minas — Evento de programação de 24 horas.</p>
+    </footer>
+
+</body>
+</html>
